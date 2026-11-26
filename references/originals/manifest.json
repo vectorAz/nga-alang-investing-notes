@@ -4,17 +4,17 @@
   "timezone": "Asia/Shanghai",
   "primary_key": "record_key",
   "body_field": "raw_bbcode",
-  "total_records": 36375,
+  "total_records": 36417,
   "counts_by_uid": {
     "150058": 27765,
-    "39700287": 2537,
-    "60916468": 872,
+    "39700287": 2553,
+    "60916468": 882,
     "65329649": 1237,
-    "67142257": 3147,
-    "67145714": 817
+    "67142257": 3160,
+    "67145714": 820
   },
   "earliest": "2016-01-02 22:08",
-  "latest": "2026-11-25 17:55",
+  "latest": "2026-11-26 14:32",
   "revision_count": 3,
   "files": [
     {
@@ -539,11 +539,11 @@
     },
     {
       "path": "users/39700287/2026-11.jsonl",
-      "records": 324,
-      "bytes": 361555,
-      "sha256": "abbe773adceaf00de98c3f69cde1cfd3c94a43c046edea3c622f82dc93d05761",
+      "records": 340,
+      "bytes": 381522,
+      "sha256": "e0a15fb62f1332fc4880115188dc7e8ea22553ceb8d09acff005813f34a7a68a",
       "earliest": "2026-11-01 00:16",
-      "latest": "2026-11-25 17:55"
+      "latest": "2026-11-26 13:01"
     },
     {
       "path": "users/60916468/2019-09.jsonl",
@@ -587,11 +587,11 @@
     },
     {
       "path": "users/60916468/2026-11.jsonl",
-      "records": 237,
-      "bytes": 260634,
-      "sha256": "da948025bfbfeb0a8c69ca6e8ce9f4f30c98e570c5085efbf27c1523ebb45715",
+      "records": 247,
+      "bytes": 268875,
+      "sha256": "4904e55483521777f3a36990671ab4240a91d0fadc7cd39756241e45104ee731",
       "earliest": "2026-11-02 18:20",
-      "latest": "2026-11-25 14:03"
+      "latest": "2026-11-26 14:23"
     },
     {
       "path": "users/65329649/2026-07.jsonl",
@@ -659,11 +659,11 @@
     },
     {
       "path": "users/67142257/2026-11.jsonl",
-      "records": 1095,
-      "bytes": 1024028,
-      "sha256": "54e053d08a15120809e0718709d9c41c8e1888f047f38cdb4b16d4bcafe2ba12",
+      "records": 1108,
+      "bytes": 1035409,
+      "sha256": "4b7afb1f81e1d620a662ed177f347b7a1460a56daae6e0554ba80e84f2bc0cb0",
       "earliest": "2026-11-02 01:26",
-      "latest": "2026-11-25 15:20"
+      "latest": "2026-11-26 14:32"
     },
     {
       "path": "users/67145714/2026-06.jsonl",
@@ -707,11 +707,11 @@
     },
     {
       "path": "users/67145714/2026-11.jsonl",
-      "records": 282,
-      "bytes": 301806,
-      "sha256": "df2cf56d020622014c7bd586ac94bc1404a4414566063b764c11142cb29c5fb2",
+      "records": 285,
+      "bytes": 304457,
+      "sha256": "5f081ab4206d66567838a84a2b3b46b264c0fdde652d6749dc3fd64c7d7509f9",
       "earliest": "2026-11-01 00:01",
-      "latest": "2026-11-25 17:42"
+      "latest": "2026-11-26 14:20"
     }
   ],
   "revisions_sha256": "6b2ee54fdd60b46e81a145fc0c167420089470c3c18a19d0a46f1a9c968d3851"
