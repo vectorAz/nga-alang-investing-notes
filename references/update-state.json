@@ -64,7 +64,7 @@
  "newly_discovered_reply_threads": {},
  "reply_search": [],
  "primary_thread_url": "https://bbs.nga.cn/read.php?tid=47288722",
- "posts_written": 11324,
+ "posts_written": 11385,
  "sources": [
   {
    "tid": 47288722,
@@ -72,14 +72,14 @@
    "author": "-阿狼-",
    "role": "op",
    "subject": "自立自强，科学技术打头阵----救赎版",
-   "rows_reported": 2371,
+   "rows_reported": 2397,
    "row_count_basis": "json_api",
-   "posts_written": 2360,
-   "visible_posts_written": 2360,
+   "posts_written": 2386,
+   "visible_posts_written": 2386,
    "previously_seen_not_returned": 0,
    "unresolved_row_difference": 11,
    "row_difference_note": "A count difference is not proof of deletion; inspect page and row diagnostics.",
-   "total_pages": 119,
+   "total_pages": 120,
    "pages_present": [
     1,
     2,
@@ -199,14 +199,15 @@
     116,
     117,
     118,
-    119
+    119,
+    120
    ],
    "pages_complete": true,
    "cached_fallback_pages": [],
    "complete": true,
    "source_file": "references/sources/tid-47288722-uid-150058.jsonl",
    "source_url": "https://bbs.nga.cn/read.php?tid=47288722&authorid=150058&__output=11",
-   "last_synced_at": "2026-12-03 09:55:41"
+   "last_synced_at": "2026-12-03 16:17:32"
   },
   {
    "tid": 47288722,
@@ -214,10 +215,10 @@
    "author": "PoW",
    "role": "priority_user",
    "subject": "自立自强，科学技术打头阵----救赎版",
-   "rows_reported": 2602,
+   "rows_reported": 2610,
    "row_count_basis": "json_api",
-   "posts_written": 2570,
-   "visible_posts_written": 2570,
+   "posts_written": 2578,
+   "visible_posts_written": 2578,
    "previously_seen_not_returned": 1,
    "unresolved_row_difference": 32,
    "row_difference_note": "A count difference is not proof of deletion; inspect page and row diagnostics.",
@@ -360,7 +361,7 @@
    "complete": true,
    "source_file": "references/sources/tid-47288722-uid-39700287.jsonl",
    "source_url": "https://bbs.nga.cn/read.php?tid=47288722&authorid=39700287&__output=11",
-   "last_synced_at": "2026-12-03 09:55:41"
+   "last_synced_at": "2026-12-03 16:17:32"
   },
   {
    "tid": 47288722,
@@ -429,7 +430,7 @@
    "complete": true,
    "source_file": "references/sources/tid-47288722-uid-60916468.jsonl",
    "source_url": "https://bbs.nga.cn/read.php?tid=47288722&authorid=60916468&__output=11",
-   "last_synced_at": "2026-12-03 09:55:41"
+   "last_synced_at": "2026-12-03 16:17:32"
   },
   {
    "tid": 47288722,
@@ -515,7 +516,7 @@
    "complete": true,
    "source_file": "references/sources/tid-47288722-uid-65329649.jsonl",
    "source_url": "https://bbs.nga.cn/read.php?tid=47288722&authorid=65329649&__output=11",
-   "last_synced_at": "2026-12-03 09:55:41"
+   "last_synced_at": "2026-12-03 16:17:32"
   },
   {
    "tid": 47288722,
@@ -523,14 +524,14 @@
    "author": "兰斯洛t",
    "role": "priority_user",
    "subject": "自立自强，科学技术打头阵----救赎版",
-   "rows_reported": 3432,
+   "rows_reported": 3459,
    "row_count_basis": "json_api",
-   "posts_written": 3420,
-   "visible_posts_written": 3420,
+   "posts_written": 3447,
+   "visible_posts_written": 3447,
    "previously_seen_not_returned": 0,
    "unresolved_row_difference": 12,
    "row_difference_note": "A count difference is not proof of deletion; inspect page and row diagnostics.",
-   "total_pages": 172,
+   "total_pages": 173,
    "pages_present": [
     1,
     2,
@@ -703,14 +704,15 @@
     169,
     170,
     171,
-    172
+    172,
+    173
    ],
    "pages_complete": true,
    "cached_fallback_pages": [],
    "complete": true,
    "source_file": "references/sources/tid-47288722-uid-67142257.jsonl",
    "source_url": "https://bbs.nga.cn/read.php?tid=47288722&authorid=67142257&__output=11",
-   "last_synced_at": "2026-12-03 09:55:41"
+   "last_synced_at": "2026-12-03 16:17:32"
   },
   {
    "tid": 47288722,
@@ -776,7 +778,7 @@
    "complete": true,
    "source_file": "references/sources/tid-47288722-uid-67145714.jsonl",
    "source_url": "https://bbs.nga.cn/read.php?tid=47288722&authorid=67145714&__output=11",
-   "last_synced_at": "2026-12-03 09:55:41"
+   "last_synced_at": "2026-12-03 16:17:32"
   },
   {
    "tid": 18718025,
@@ -2065,7 +2067,7 @@
  ],
  "complete_for_registered_sources": false,
  "cross_forum_complete": false,
- "cross_forum_note": "primary-thread-only refresh | 2026-11-24 10:53:07 主帖六位用户单点刷新；跨主题 sources 仍为 2026-11-04 快照 | （跨主题 14 条来源仍为 2026-11-04 快照，本次只刷新主帖六位用户） | 2026-11-24 13:54:52 主帖六位用户单点刷新至 2026-11-24 13:54:52；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-24 17:07:51 主帖六位用户单点刷新至 2026-11-24 17:07:51；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-25 18:05:07 主帖六位用户单点刷新至 2026-11-25 18:05:07；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-26 14:36:56 主帖六位用户单点刷新至 2026-11-26 14:36:56；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-27 13:09:43 主帖六位用户单点刷新至 2026-11-27 13:09:43；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-12-03 09:55:41 主帖六位用户单点刷新至 2026-12-03 09:55:41；跨主题 14 条 sources 仍为 2026-11-04 快照",
+ "cross_forum_note": "primary-thread-only refresh | 2026-11-24 10:53:07 主帖六位用户单点刷新；跨主题 sources 仍为 2026-11-04 快照 | （跨主题 14 条来源仍为 2026-11-04 快照，本次只刷新主帖六位用户） | 2026-11-24 13:54:52 主帖六位用户单点刷新至 2026-11-24 13:54:52；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-24 17:07:51 主帖六位用户单点刷新至 2026-11-24 17:07:51；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-25 18:05:07 主帖六位用户单点刷新至 2026-11-25 18:05:07；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-26 14:36:56 主帖六位用户单点刷新至 2026-11-26 14:36:56；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-11-27 13:09:43 主帖六位用户单点刷新至 2026-11-27 13:09:43；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-12-03 09:55:41 主帖六位用户单点刷新至 2026-12-03 09:55:41；跨主题 14 条 sources 仍为 2026-11-04 快照 | 2026-12-03 16:17:32 主帖六位用户单点刷新至 2026-12-03 16:17:32；跨主题 14 条 sources 仍为 2026-11-04 快照",
  "authenticated_discovery": false,
- "updated_at": "2026-12-03 09:55:41"
+ "updated_at": "2026-12-03 16:17:32"
 }
