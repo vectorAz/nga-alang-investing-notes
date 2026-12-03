@@ -29,11 +29,21 @@ def load_archive(root: Path = DEFAULT_ROOT) -> list[dict]:
         return []
     manifest = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))
     posts = []
+    seen = set()
     for item in manifest['files']:
         path = root / item['path']
         if root.resolve() not in path.resolve().parents:
             raise ValueError('Archive file path escapes originals directory')
+        seen.add(item['path'])
         posts.extend(read_jsonl(path))
+    # Shards that exist on disk but are missing from the manifest must still be loaded,
+    # otherwise write_archive() treats them as obsolete and deletes their records.
+    users_dir = root / 'users'
+    if users_dir.exists():
+        for path in sorted(users_dir.rglob('*.jsonl')):
+            relative = path.relative_to(root).as_posix()
+            if relative not in seen:
+                posts.extend(read_jsonl(path))
     return sorted(posts, key=sort_key)
 
 
