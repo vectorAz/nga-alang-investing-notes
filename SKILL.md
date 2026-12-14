@@ -79,6 +79,13 @@ python scripts/update_thread.py --add-thread 主题TID
 python scripts/update_thread.py --add-thread-for 60916468:主题TID
 ```
 
+把人工整理的 2016-2026 发言总表 CSV 并回备份（按同作者同分钟、正文去引用块后比对去重，新增记录没有 PID，只带楼层）：
+
+```powershell
+python scripts/import_wolf_summary_csv.py --csv "路径/狼大发言总表_2016-2026.csv" --dry-run
+python scripts/import_wolf_summary_csv.py --csv "路径/狼大发言总表_2016-2026.csv" --batch 20261214
+```
+
 配置位于 `references/tracking-config.json`。主追踪地址固定为 `https://bbs.nga.cn/read.php?tid=47288722`，楼主 UID 为 150058；重点 UID 为 60916468、67142257、67145714、39700287、65329649。更新后检查 `references/update-state.json`：
 
 - `complete_for_registered_sources=true` 只表示已登记来源的公开“只看作者”页面抓取完整。

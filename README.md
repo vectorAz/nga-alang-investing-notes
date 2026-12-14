@@ -39,6 +39,15 @@ python scripts/archive_store.py --export /path/to/all-posts.jsonl
 
 曾抓到但本次已不再返回的记录会保留并标记 `not_returned`，不会因刷新覆盖而丢失。作者分页中的位置不是原主题的全帖楼层号。
 
+## 并入人工整理的发言总表
+
+```sh
+python scripts/import_wolf_summary_csv.py --csv "路径/狼大发言总表_2016-2026.csv" --dry-run
+python scripts/import_wolf_summary_csv.py --csv "路径/狼大发言总表_2016-2026.csv" --batch 20261214
+```
+
+按「同作者 + 同分钟 + 正文去引用块后相等或包含」去重，只写入归档里缺的行。新增记录沿用 `excel:` 主键、保留楼层与主类，但没有 PID，引用时给 TID、楼层和日期。统计见 `references/originals/wolf-summary-import.json`。
+
 ## 检查脚本
 
 ```sh

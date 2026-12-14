@@ -45,3 +45,18 @@ python scripts/import_excel_archive.py --workbook "路径.xlsx" --batch 20260926
 ```
 
 主题号按工作表内引用块出现最多的 tid 推断；已在归档中的行按“同用户 + 同时间 + 正文相等或包含”跳过，开帖被旧日期重复收录时按正文相似度 ≥ 0.9 跳过。导入批次、工作表归属和去重结果登记在 `excel-import-meta.json`，下载来源表本身不入库。
+
+## 发言总表 CSV 导入
+
+人工整理的 `狼大发言总表_2016-2026.csv` 是七列表（时间、年份、主类、楼层、字数、来源、正文）。正文只保留阿狼本人文字、引用块已剥离；`NGA` 来源的行带楼层号，但整张表没有 PID。用 `scripts/import_wolf_summary_csv.py` 并入：
+
+```sh
+python scripts/import_wolf_summary_csv.py --csv "路径/狼大发言总表_2016-2026.csv" --dry-run
+python scripts/import_wolf_summary_csv.py --csv "路径/狼大发言总表_2016-2026.csv" --batch 20261214
+```
+
+去重顺序：先按「同作者 + 同分钟」比对归档，正文去掉引用块后相等或互相包含即视为同一帖；再按全表正文完全相同兜底；最后按主题首楼相似度 ≥ 0.9 拦截被旧日期重复收录的开帖。新记录沿用 `excel:` 主键，`source=excel-archive`，并额外写入 `import_sheet`（表的来源列，如 `xlsx:2025`、`NGA`）、`thread_floor`（楼层）和 `topic_class`（主类），`import_workbook` 记 CSV 文件名。
+
+主题号按日期区间推断：2016-2017 → 8869728、2020-12～2021 → 24900465、2022 → 30081858、2025 → 43098323、2026-01-01～07-22 → 45974302、2026-07-23～07-31 15:10 → 47207407、之后 → 47288722。导入统计写入 `originals/wolf-summary-import.json`，CSV 原件不入库。
+
+这些记录没有 PID，引用时只能给 TID、楼层和日期，不能当作站点 PID 使用。日后站点同步取回同一帖时会另生成 `post:` 记录，需要精确 PID 时以站点记录为准，用 `source=excel-archive` 可以筛出仅存在于汇总表的行。

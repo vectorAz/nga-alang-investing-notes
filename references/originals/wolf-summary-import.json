@@ -1,0 +1,32 @@
+{
+  "archive_before": 36952,
+  "archive_after": 37211,
+  "rows_read": 28004,
+  "already_in_archive": 27745,
+  "new_records": 259,
+  "new_by_source": {
+    "NGA": 259
+  },
+  "new_by_year": {
+    "2026": 259
+  },
+  "new_range": [
+    "2026-11-12 10:13",
+    "2026-12-14 11:26"
+  ],
+  "batches": {
+    "wolf-summary-20261214": {
+      "csv": "狼大发言总表_2016-2026.csv",
+      "imported_at": "2026-12-14T18:20:06+08:00",
+      "rows_read": 28004,
+      "new_records": 259,
+      "new_by_source": {
+        "NGA": 259
+      },
+      "new_range": [
+        "2026-11-12 10:13",
+        "2026-12-14 11:26"
+      ]
+    }
+  }
+}
