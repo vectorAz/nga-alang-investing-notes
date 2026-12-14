@@ -4,9 +4,9 @@
   "timezone": "Asia/Shanghai",
   "primary_key": "record_key",
   "body_field": "raw_bbcode",
-  "total_records": 37460,
+  "total_records": 37528,
   "counts_by_uid": {
-    "150058": 28082,
+    "150058": 28150,
     "39700287": 2700,
     "60916468": 929,
     "65329649": 1237,
@@ -14,7 +14,7 @@
     "67145714": 855
   },
   "earliest": "2016-01-02 22:08",
-  "latest": "2026-12-12 00:32",
+  "latest": "2026-12-14 11:26",
   "revision_count": 3,
   "files": [
     {
@@ -499,11 +499,11 @@
     },
     {
       "path": "users/150058/2026-12.jsonl",
-      "records": 256,
-      "bytes": 301879,
-      "sha256": "1c2a24585130bc978d4a5d4808c7096f4211fdec8870bbb467944f8d332fc8c7",
+      "records": 320,
+      "bytes": 375036,
+      "sha256": "eb1ae95fdd7be884f4f3460a6c9ffcf3134e65c23614d0f69c3dd75ea9282b39",
       "earliest": "2026-12-01 09:54",
-      "latest": "2026-12-11 21:02"
+      "latest": "2026-12-14 11:26"
     },
     {
       "path": "users/39700287/2024-07.jsonl",

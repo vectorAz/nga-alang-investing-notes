@@ -1,32 +1,33 @@
 {
-  "archive_before": 36952,
-  "archive_after": 37211,
+  "archive_before": 37464,
+  "archive_after": 37528,
   "rows_read": 28004,
-  "already_in_archive": 27745,
-  "new_records": 259,
+  "already_in_archive": 27940,
+  "new_records": 64,
   "new_by_source": {
-    "NGA": 259
+    "NGA": 64
   },
   "new_by_year": {
-    "2026": 259
+    "2026": 64
   },
   "new_range": [
-    "2026-11-12 10:13",
+    "2026-12-04 09:44",
     "2026-12-14 11:26"
   ],
   "batches": {
     "wolf-summary-20261214": {
       "csv": "狼大发言总表_2016-2026.csv",
-      "imported_at": "2026-12-14T18:20:06+08:00",
+      "imported_at": "2026-12-14T18:23:28+08:00",
       "rows_read": 28004,
-      "new_records": 259,
+      "new_records": 64,
       "new_by_source": {
-        "NGA": 259
+        "NGA": 64
       },
       "new_range": [
-        "2026-11-12 10:13",
+        "2026-12-04 09:44",
         "2026-12-14 11:26"
       ]
     }
-  }
+  },
+  "note": "先按仅含 excel 记录的归档导入 259 行；远端 4802343 同步（带 PID，覆盖到 12-12）后以站点记录为准重跑，最终新增 64 行，其余 195 行改由站点记录承载。"
 }
