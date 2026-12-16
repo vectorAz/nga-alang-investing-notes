@@ -5,6 +5,10 @@ description: 检索、引用、更新和归纳 NGA 主题 47288722 中楼主“-
 
 # 阿狼及重点用户 NGA 资料库
 
+## 狼楼日常更新
+
+在 vectorAz/nga-alang-investing-notes 的 main 工作副本中执行 `python scripts/sync_excel.py`，使用已有技能缓存时追加 `--skill-dir 技能目录`。它会增量更新六位作者，校验归档，重建并逐行核对 wolf-history.xlsx，提交原文分片和 Excel，推送并检查远端。已通过其他脚本更新工作副本归档时执行 `python scripts/sync_excel.py --publish-only`。仅在本人已授权的仓库使用上传流程。遇到失败要报告具体缺口，保留本地更新，不强推。
+
 ## 检索
 
 原文统一从随 skill 发布的 `references/originals/` 备份读取，先运行检索脚本，再按 PID、TID、UID 或日期用 `--raw`／`--json` 核对完整原文。不要仅凭检索预览引用，也不要优先读取可能陈旧的 `full-posts.jsonl` 派生副本。备份覆盖全部已收录用户与记录，不代表全站完整回复。
