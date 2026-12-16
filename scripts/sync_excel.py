@@ -35,14 +35,18 @@ def main():
             write_archive([p for p in rows if previous.get(record_key(p))!=p['raw_bbcode']])
         status=dict(updated_at=datetime.datetime.now().astimezone().isoformat(),sources=results)
         (DEFAULT_ROOT/'primary-tail-refresh.json').write_bytes((json.dumps(status,ensure_ascii=False,indent=2)+'\n').encode())
+    import asyncio,browser_media
+    asyncio.run(browser_media.run())
     build()
-    paths=['references/originals','wolf-history.xlsx']
+    paths=['references/originals','wolf-history.xlsx','media']
     git('add','--',*paths)
     if git('diff','--cached','--name-only'):
         git('commit','-m','Refresh NGA originals and offline Excel timeline','--',*paths)
     git('push','origin','HEAD:main')
     if git('ls-remote','origin','refs/heads/main').split()[0]!=git('rev-parse','HEAD'):
         raise RuntimeError('Remote verification failed')
+    missing=sum('error' in v for v in json.loads(browser_media.INDEX.read_text('utf8')).values())
+    print('Unresolved image URLs:',missing)
     print('Published',git('rev-parse','HEAD'))
 
 if __name__=='__main__':

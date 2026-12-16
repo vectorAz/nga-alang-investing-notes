@@ -1,6 +1,6 @@
-[下载完整离线 Excel](https://github.com/vectorAz/nga-alang-investing-notes/raw/main/wolf-history.xlsx) · [历史原文库](references/originals/)
+[下载离线整包](https://github.com/vectorAz/nga-alang-investing-notes/archive/refs/heads/main.zip) · [下载完整离线 Excel](https://github.com/vectorAz/nga-alang-investing-notes/raw/main/wolf-history.xlsx) · [历史原文库](references/originals/)
 
-时间线按作者和分钟比较去引用后的正文。仅有一条旧表和一条论坛记录且内容匹配时，旧表行移至“旧表对照”。图片保留原始引用。日常更新运行 `python scripts/sync_excel.py`，会推送至本仓库 main。
+时间线按作者和分钟比较去引用后的正文。仅有一条旧表和一条论坛记录且内容匹配时，旧表行移至“旧表对照”。解压后保留 Excel 同级的 media 文件夹，点击 C 列打开本条图文，点击图片查看原图。下载失败的链接保留在 media/index.json，下次自动重试。日常更新运行 `python scripts/sync_excel.py`，会推送至本仓库 main。
 
 # NGA 狼楼追踪与历史完整性检查
 
