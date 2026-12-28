@@ -4,17 +4,17 @@
   "timezone": "Asia/Shanghai",
   "primary_key": "record_key",
   "body_field": "raw_bbcode",
-  "total_records": 38319,
+  "total_records": 38357,
   "counts_by_uid": {
-    "150058": 28471,
-    "39700287": 2826,
+    "150058": 28475,
+    "39700287": 2834,
     "60916468": 931,
     "65329649": 1237,
-    "67142257": 3977,
+    "67142257": 4003,
     "67145714": 877
   },
   "earliest": "2016-01-02 22:08",
-  "latest": "2026-12-25 15:37",
+  "latest": "2026-12-28 09:43",
   "revision_count": 4,
   "files": [
     {
@@ -499,11 +499,11 @@
     },
     {
       "path": "users/150058/2026-12.jsonl",
-      "records": 641,
-      "bytes": 784421,
-      "sha256": "3e26621c6a865501940cf2b550f3064894d158685f8b3bef846f22d11b1690a2",
+      "records": 645,
+      "bytes": 790891,
+      "sha256": "90428455aa6cc777deaa759153a54e70604ba114f89fbf33652a2293a693d712",
       "earliest": "2026-12-01 09:54",
-      "latest": "2026-12-25 15:37"
+      "latest": "2026-12-25 16:09"
     },
     {
       "path": "users/39700287/2024-07.jsonl",
@@ -555,11 +555,11 @@
     },
     {
       "path": "users/39700287/2026-12.jsonl",
-      "records": 247,
-      "bytes": 275013,
-      "sha256": "c11f8aafabbe907ddb932a424457e34d64d2cbceb6c8e4cd9deedec87f562989",
+      "records": 255,
+      "bytes": 283821,
+      "sha256": "9f7910dabfebce0db95c71372200cbe041c5224bf5b517b8113eea6a28885895",
       "earliest": "2026-12-01 13:00",
-      "latest": "2026-12-25 15:04"
+      "latest": "2026-12-28 09:43"
     },
     {
       "path": "users/60916468/2019-09.jsonl",
@@ -691,11 +691,11 @@
     },
     {
       "path": "users/67142257/2026-12.jsonl",
-      "records": 626,
-      "bytes": 613150,
-      "sha256": "61de257533556c2b7cb74afc76c93e80b2878f889779161aa575d73c0bd6f79b",
+      "records": 652,
+      "bytes": 642890,
+      "sha256": "a40906c5f3e6b32ea1804b02ebdaf5c426c9605f435a8469d8d80da45138e808",
       "earliest": "2026-12-01 00:09",
-      "latest": "2026-12-25 10:56"
+      "latest": "2026-12-26 13:48"
     },
     {
       "path": "users/67145714/2026-06.jsonl",
